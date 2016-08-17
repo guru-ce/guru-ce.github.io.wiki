@@ -1,0 +1,45 @@
+# Brazilian Companies using Ruby on Rails
+
+## Região Norte
+### Acre
+### Amapá
+### Amazonas
+### Pará
+### Rondônia
+### Roraima
+### Tocantins
+
+## Região Nordeste
+### Alagoas
+### Bahia
+### Ceará
+### Maranhão
+### Paraíba
+### Pernambuco
+### Piauí
+### Rio Grande do Norte
+### Sergipe
+
+## Região Centro-Oeste
+### Distrito Federal
+### Goiás
+### Mato Grosso
+### Mato Grosso do Sul
+
+## Região Sudeste
+### Espírito Santo
+### Minas Gerais
+### Rio de Janeiro
+- Rio de Janeiro
+ - [helabs](https://helabs.com/br) - consultoria
+
+### São Paulo
+- São Paulo
+ - [plataformatec](http://plataformatec.com.br/) - consultoria
+
+## Região Sul
+### Paraná
+### Rio Grande do Sul
+### Santa Catarina
+- Florianópolis
+ - [resultadosdigitais](http://resultadosdigitais.com.br) - marketing digital de resultados

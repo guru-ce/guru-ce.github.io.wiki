@@ -1,4 +1,4 @@
-# Brazilian Companies using Ruby on Rails
+# Empresas Brasileiras usando Ruby on Rails
 
 ## Região Norte
 ### Acre

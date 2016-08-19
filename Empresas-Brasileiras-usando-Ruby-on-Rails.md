@@ -15,6 +15,7 @@
 ### Ceará
 - Fortaleza
  - [agendakids](https://agendakidsdigital.com) - Startup de comunicação pais/escola
+
 ### Maranhão
 ### Paraíba
 ### Pernambuco

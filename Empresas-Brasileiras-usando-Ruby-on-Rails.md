@@ -15,6 +15,8 @@
 ### Ceará
 - Fortaleza
  - [agendakids](https://agendakidsdigital.com) - Startup de comunicação pais/escola
+ - [Grupo Fortes](http://www.grupofortes.com.br)
+ - Procuradoria Geral do Município de Fortaleza
 
 ### Maranhão
 ### Paraíba

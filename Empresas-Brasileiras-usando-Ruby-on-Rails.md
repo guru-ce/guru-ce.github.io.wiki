@@ -18,6 +18,7 @@
  - [Grupo Fortes](http://www.grupofortes.com.br)
  - [Procuradoria Geral do Município de Fortaleza]()
  - [Institulo Atlântico](http://www.atlantico.com.br/)
+ - [GoCase](http://www.gocase.com.br/)
 
 ### Maranhão
 ### Paraíba

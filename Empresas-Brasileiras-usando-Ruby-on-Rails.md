@@ -43,6 +43,7 @@
 - São Paulo
  - [Plataformatec](http://plataformatec.com.br/) - consultoria
  - [Magnetis](https://magnetis.com.br/)
+ - [Codeminer42](http://www.codeminer42.com/)
 
 ## Região Sul
 ### Paraná

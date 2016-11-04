@@ -41,7 +41,8 @@
 
 ### São Paulo
 - São Paulo
- - [plataformatec](http://plataformatec.com.br/) - consultoria
+ - [Plataformatec](http://plataformatec.com.br/) - consultoria
+ - [Magnetis](https://magnetis.com.br/)
 
 ## Região Sul
 ### Paraná

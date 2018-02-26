@@ -40,7 +40,7 @@
 ### Rio de Janeiro
 - Rio de Janeiro
  - [helabs](https://helabs.com/br) - consultoria
- - [Mainô](www.maino.com.br/) - ERP SaaS
+ - [Mainô](http://www.maino.com.br/) - ERP SaaS
 
 ### São Paulo
 - São Paulo

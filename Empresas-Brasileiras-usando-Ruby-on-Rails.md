@@ -20,7 +20,7 @@
  - [Institulo Atlântico](http://www.atlantico.com.br/)
  - [GoCase](http://www.gocase.com.br/)
  - [FFIT](https://ffit.com.br/)
- - [Resolvvi] (https://www.resolvvi.com)
+ - Resolvvi (https://www.resolvvi.com)
 
 ### Maranhão
 ### Paraíba
